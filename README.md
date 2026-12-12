@@ -1,4 +1,4 @@
-﻿<!-- ═══════════════════════════════════════════════════════════════
+<!-- ═══════════════════════════════════════════════════════════════
      純視覚 · 時崎狂三テーマ（黑 / 猩红 / 古铜金）
      仓库名必须是 kurumitokisaki12666（与用户名一致）才会显示在主页顶部
      ═══════════════════════════════════════════════════════════════ -->
@@ -20,6 +20,10 @@
   <img alt="focus" src="https://img.shields.io/badge/Focus-Telegram%20Bots%20%C2%B7%20Proxy%20Clients-8b0012?style=flat-square">
   <img alt="stack" src="https://img.shields.io/badge/Stack-Rust%20%C2%B7%20Go%20%C2%B7%20Dart%20%C2%B7%20C%2B%2B-a67c00?style=flat-square">
   <img alt="open to work" src="https://img.shields.io/badge/Status-Open%20to%20Work-1a7f37?style=flat-square">
+</p>
+
+<p align="center">
+  <img alt="Kurumi Tokisaki" src="./assets/character.webp" width="100%">
 </p>
 
 <p align="center">
