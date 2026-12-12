@@ -2,12 +2,10 @@ name: Generate Snake
 
 on:
   schedule:
-    # 每 12 小时跑一次（UTC）
     - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
 
 jobs:
   generate:
@@ -15,16 +13,13 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Generate snake (light + dark)
-        uses: Platane/snk/svg-only@v3
+      - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: kurumitokisaki12666
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v4
+            dist/github-snake.svg?color_snake=#a67c00&color_dots=#ebedf0,#f3c6cd,#df6b7d,#c8102e,#8b0012
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#d4af37&color_dots=#161b22,#3f0a14,#72101f,#a80f28,#e0324a
+      - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
