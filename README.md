@@ -1,10 +1,14 @@
-<h1 align="center">時崎狂三</h1>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1500&amp;color=E0324A&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Now%2C+let%27s+begin+our+date.;Telegram+Bots+%7C+Proxy+Clients;Open+to+Work" width="650" alt="Now, let's begin our date. · Telegram Bots | Proxy Clients · Open to Work">
-</p>
-
-<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/title-dark.svg">
+    <img src="assets/title-light.svg" width="480" alt="時崎狂三 · Tokisaki Kurumi">
+  </picture>
+  <br>
+  <picture>
+    <source media="(max-width: 540px)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1500&amp;color=E0324A&amp;center=true&amp;vCenter=true&amp;width=390&amp;height=44&amp;lines=Now%2C+let%27s+begin+our+date.;Telegram+Bots+%7C+Proxy+Clients;Open+to+Work">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1500&amp;color=E0324A&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=Now%2C+let%27s+begin+our+date.;Telegram+Bots+%7C+Proxy+Clients;Open+to+Work" width="500" alt="Now, let's begin our date. · Telegram Bots | Proxy Clients · Open to Work">
+  </picture>
+  <br>
   <a href="https://t.me/kurumi888"><img src="https://img.shields.io/badge/%E5%8A%A0%E5%85%A5%E7%BE%A4%E7%BB%84-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="加入群组"></a>
 </p>
 
