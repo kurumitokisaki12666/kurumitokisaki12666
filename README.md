@@ -1,4 +1,4 @@
-<!-- ═══════════════════════════════════════════════════════════════
+﻿<!-- ═══════════════════════════════════════════════════════════════
      純視覚 · 時崎狂三テーマ（黑 / 猩红 / 古铜金）
      仓库名必须是 kurumitokisaki12666（与用户名一致）才会显示在主页顶部
      ═══════════════════════════════════════════════════════════════ -->
@@ -53,9 +53,7 @@
   <img alt="" src="./assets/divider.svg" width="100%">
 </p>
 
-<p align="center">
-  <img alt="Zafkiel" src="./assets/kurumi-chibi.svg" width="230">
-</p>
+
 
 <p align="center">
   <img alt="visitors" src="https://komarev.com/ghpvc/?username=kurumitokisaki12666&label=Visitors&color=c8102e&style=flat-square">
