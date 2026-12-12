@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Kurumi Tokisaki — Telegram bots, proxy clients, cross-platform apps">
+  <title>Kurumi Tokisaki</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7ff"/>
+      <stop offset="0.45" stop-color="#f1e9fe"/>
+      <stop offset="1" stop-color="#eef6ff"/>
+    </linearGradient>
+    <radialGradient id="glowA">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowC">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3b0764"/>
+      <stop offset="0.45" stop-color="#6d28d9"/>
+      <stop offset="0.78" stop-color="#a21caf"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#4c1d95" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+
+  <circle cx="1010" cy="140" r="300" fill="url(#glowA)" opacity="0.9">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="120" cy="292" r="260" fill="url(#glowB)" opacity="0.85"/>
+  <circle cx="700" cy="16" r="220" fill="url(#glowC)" opacity="0.75"/>
+
+  <rect x="0.5" y="0.5" width="1199" height="299" fill="none" stroke="#6d28d9" stroke-opacity="0.1"/>
+
+  <g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+    <text x="88" y="98" font-size="13" letter-spacing="4.5" fill="#7c3aed" opacity="0.85">TELEGRAM · PROXY · CROSS-PLATFORM</text>
+    <text x="86" y="176" font-size="66" font-weight="700" letter-spacing="1" fill="url(#title)">Kurumi Tokisaki</text>
+    <line x1="88" y1="212" x2="430" y2="212" stroke="url(#rule)" stroke-width="2"/>
+    <text x="88" y="252" font-size="17" letter-spacing="0.6" fill="#52525b">Bots, clients &amp; cores — built for fun, shipped for real.</text>
+  </g>
+
+  <g fill="none" stroke-linecap="round">
+    <circle cx="1000" cy="150" r="88" stroke="#6d28d9" stroke-opacity="0.25" stroke-width="1.5"/>
+    <circle cx="1000" cy="150" r="74" stroke="#a855f7" stroke-opacity="0.28" stroke-width="1"/>
+    <g stroke="#6d28d9" stroke-opacity="0.45" stroke-width="2">
+      <line x1="1000" y1="72" x2="1000" y2="64"/>
+      <line x1="1043" y1="75.5" x2="1039" y2="82.5"/>
+      <line x1="1074.5" y1="107" x2="1067.5" y2="111"/>
+      <line x1="1086" y1="150" x2="1078" y2="150"/>
+      <line x1="1074.5" y1="193" x2="1067.5" y2="189"/>
+      <line x1="1043" y1="224.5" x2="1039" y2="217.5"/>
+      <line x1="1000" y1="236" x2="1000" y2="228"/>
+      <line x1="957" y1="224.5" x2="961" y2="217.5"/>
+      <line x1="925.5" y1="193" x2="932.5" y2="189"/>
+      <line x1="914" y1="150" x2="922" y2="150"/>
+      <line x1="925.5" y1="107" x2="932.5" y2="111"/>
+      <line x1="957" y1="75.5" x2="961" y2="82.5"/>
+    </g>
+    <line x1="1000" y1="150" x2="1000" y2="102" stroke="#a21caf" stroke-width="2.5">
+      <animateTransform attributeName="transform" type="rotate" from="0 1000 150" to="360 1000 150" dur="300s" repeatCount="indefinite"/>
+    </line>
+    <line x1="1000" y1="150" x2="1026" y2="150" stroke="#0e7490" stroke-width="2" stroke-opacity="0.85">
+      <animateTransform attributeName="transform" type="rotate" from="0 1000 150" to="360 1000 150" dur="25s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  <circle cx="1000" cy="150" r="4" fill="#a21caf"/>
+</svg>
