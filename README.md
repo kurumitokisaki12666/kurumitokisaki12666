@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/kurumi.webp" width="620" alt="時崎狂三">
+  <img src="https://raw.githubusercontent.com/kurumitokisaki12666/kurumitokisaki12666/refs/heads/main/assets/kurumi.webp" width="620" alt="時崎狂三">
 </p>
 
 ---
